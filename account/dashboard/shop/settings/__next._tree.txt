@@ -1,4 +1,4 @@
 :HL["/chatyar-preview/account/_next/static/css/1d03c3f00f069c4b.css","style"]
 :HL["/chatyar-preview/account/_next/static/css/77445ed69b015a27.css","style"]
 :HL["/chatyar-preview/account/_next/static/css/0e6181d42c83d26d.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"dashboard","param":null,"prefetchHints":0,"slots":{"children":{"name":"shop","param":null,"prefetchHints":0,"slots":{"children":{"name":"settings","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"_TQuLMsgjfYV8U8BsN-Bo"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"dashboard","param":null,"prefetchHints":0,"slots":{"children":{"name":"shop","param":null,"prefetchHints":0,"slots":{"children":{"name":"settings","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"M_c1F6wJ9ctgPA8Y1XXTR"}
