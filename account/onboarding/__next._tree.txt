@@ -1,4 +1,4 @@
-:HL["/chatyar-preview/account/onboarding-v0.4.0/_next/static/css/956d8610b935e940.css","style"]
-:HL["/chatyar-preview/account/onboarding-v0.4.0/_next/static/css/77445ed69b015a27.css","style"]
-:HL["/chatyar-preview/account/onboarding-v0.4.0/_next/static/css/23d329716bdc8ce2.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"onboarding","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"CL7BA27CmD8NV4tZpoheT"}
+:HL["/chatyar-preview/account/onboarding-v0.4.2/_next/static/css/66866ed0b32418df.css","style"]
+:HL["/chatyar-preview/account/onboarding-v0.4.2/_next/static/css/77445ed69b015a27.css","style"]
+:HL["/chatyar-preview/account/onboarding-v0.4.2/_next/static/css/5fc2688fcf652530.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"onboarding","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"Oc9WQHyB89cvawg2VFP7H"}
